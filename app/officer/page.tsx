@@ -34,6 +34,7 @@ import { AuthAccountBadge } from '@/components/AuthAccountBadge';
 import { BhopalGoogleMap } from '@/components/BhopalGoogleMap';
 import { EscalationLadder } from '@/components/EscalationLadder';
 import { PortalSwitcher } from '@/components/PortalSwitcher';
+import { SystemAuditSummary } from '@/components/SystemAuditSummary';
 import { SystemicBriefModal } from '@/components/SystemicBriefModal';
 import { evaluateNoteHeuristically, useJanSetu } from '@/context/JanSetuContext';
 import { speakText, stopSpeaking } from '@/lib/speech';
@@ -729,6 +730,20 @@ export default function OfficerCommandCenterPage() {
                 Dismiss
               </button>
             </div>
+          )}
+
+          {(activeTab === 'triage' || activeTab === 'audit') && (
+            <SystemAuditSummary
+              verifiedRate={verifiedRate}
+              clusters={clusters}
+              onInspectWardCluster={(clusterId, wardTitle) => {
+                setActiveTab('triage');
+                handleSelectCluster(clusterId);
+                setActionToast(
+                  `Focused active cluster in ${wardTitle} from 30-day System Audit.`
+                );
+              }}
+            />
           )}
 
           {/* Sub-Views for Policy Diff / Audit Logs */}

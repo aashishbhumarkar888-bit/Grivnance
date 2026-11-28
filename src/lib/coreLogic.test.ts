@@ -18,7 +18,7 @@ import {
   evaluateLiveSchemeMatches,
   parseGoCircularDeterministically,
 } from './policyEngine';
-import { GO_RULES_LEDGER } from '../../lib/seed-data';
+import { GO_RULES_LEDGER, BHOPAL_WARDS } from '../../lib/seed-data';
 import {
   BHOPAL_CITY_CENTER,
   resolveClusterCoordinates,
@@ -26,6 +26,10 @@ import {
 } from './wardCoords';
 import { isAuthorizedOfficerAdmin } from './firebaseAuth';
 import { isAdminUnlockShortcut } from './adminShortcut';
+import {
+  buildWard30DayTrend,
+  selectVisibleWardSeries,
+} from './systemAudit';
 
 test('scrubPii masks Aadhaar, Indian mobile, PAN, IFSC, and bank account numbers', () => {
   const sample =
@@ -318,6 +322,35 @@ test('isAdminUnlockShortcut matches Ctrl+Shift+A and ignores unrelated keys', ()
     isAdminUnlockShortcut({ ctrlKey: true, metaKey: false, shiftKey: true, key: 'K', code: 'KeyK' }),
     false
   );
+});
+
+test('buildWard30DayTrend produces 30 daily points and ranks deteriorating wards worst-first', () => {
+  const dataset = buildWard30DayTrend(BHOPAL_WARDS, 89.4);
+
+  assert.equal(dataset.points.length, 30);
+  assert.equal(dataset.points[29].municipalAvg, 89.4);
+  assert.equal(dataset.points[29]['W-12'], 61);
+  assert.equal(dataset.points[29]['W-16'], 58);
+
+  // Steepest decline should be ranked first (W-12 dropped from 76 -> 61 = -15.0 pts)
+  assert.equal(dataset.deterioratingWards[0].code, 'W-12');
+  assert.equal(dataset.deterioratingWards[0].delta30d, -15);
+  assert.equal(dataset.deterioratingWards[0].status, 'deteriorating');
+  assert.ok(dataset.deterioratingWards.some((w) => w.code === 'W-16'));
+  assert.ok(dataset.deterioratingWards.some((w) => w.code === 'W-14'));
+
+  const focusSeries = selectVisibleWardSeries(dataset.wardSummaries, 'focus');
+  assert.ok(focusSeries.every((w) => w.status === 'deteriorating'));
+
+  const allWithSpotlight = selectVisibleWardSeries(
+    dataset.wardSummaries,
+    'focus',
+    'W-09'
+  );
+  assert.ok(allWithSpotlight.some((w) => w.code === 'W-09'));
+
+  const allSeries = selectVisibleWardSeries(dataset.wardSummaries, 'all');
+  assert.equal(allSeries.length, BHOPAL_WARDS.length);
 });
 
 
