@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-deep-navy: #1E3A8A;
+  --color-saffron: #EA580C;
+  --color-emerald-verified: #059669;
+  --color-warm-white: #F8FAFC;
+  --color-tricolor-saffron: #FF9933;
+  --color-tricolor-white: #FFFFFF;
+  --color-tricolor-green: #138808;
+
+  --color-light-primary: #1E3A8A;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #EFF0FF;
+  --color-light-on-primary-container: #00164E;
+
+  --color-light-secondary: #A73A00;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FFEDE7;
+  --color-light-on-secondary-container: #5A1C00;
+
+  --color-light-tertiary: #005137;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #BEFFDC;
+  --color-light-on-tertiary-container: #002114;
+
+  --color-light-warning: #904D00;
+  --color-light-on-warning: #FFFFFF;
+  --color-light-warning-container: #FFDCC3;
+  --color-light-on-warning-container: #2F1500;
+
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+
+  --color-light-background: #F8FAFC;
+  --color-light-on-background: #0F172A;
+  --color-light-surface: #F8FAFC;
+  --color-light-surface-dim: #E2E8F0;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F1F5F9;
+  --color-light-surface-container: #E2E8F0;
+  --color-light-surface-container-high: #CBD5E1;
+  --color-light-surface-container-highest: #94A3B8;
+  --color-light-on-surface: #0F172A;
+  --color-light-surface-variant: #E1E1EF;
+  --color-light-on-surface-variant: #334155;
+  --color-light-outline: #64748B;
+  --color-light-outline-variant: #CBD5E1;
+  --color-light-inverse-surface: #1E293B;
+  --color-light-inverse-on-surface: #F8FAFC;
+  --color-light-inverse-primary: #B6C4FF;
+
+  --font-sans: var(--font-noto-sans), "Noto Sans", sans-serif;
+  --font-mono: var(--font-spline-sans-mono), "Spline Sans Mono", monospace;
+}
+
+@keyframes voiceRing {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.35;
+  }
+  50% {
+    transform: scale(1.16);
+    opacity: 0.12;
+  }
+}
+
+.voice-pulse-ring {
+  animation: voiceRing 2000ms cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .voice-pulse-ring {
+    animation: none;
+  }
+}
+
+.high-contrast-mode {
+  filter: contrast(1.18);
+}
+
+.ward-poly {
+  cursor: pointer;
+  transition: opacity 150ms ease-out;
+}
+
+.ward-poly:hover {
+  opacity: 0.85;
+}
+
+@layer base {
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible,
+  [role='tab']:focus-visible,
+  [role='button']:focus-visible {
+    outline: 2.5px solid #1e3a8a;
+    outline-offset: 2px;
+  }
+
+  .ward-poly-group:focus-visible {
+    outline: 3px solid #1e3a8a;
+    outline-offset: 2px;
+  }
+}
+
+@media print {
+  body.printing-receipt-mode * {
+    visibility: hidden;
+  }
+
+  body.printing-receipt-mode .print-receipt-overlay,
+  body.printing-receipt-mode .print-receipt-sheet,
+  body.printing-receipt-mode .print-receipt-sheet *,
+  body.printing-receipt-mode .print-memo-overlay,
+  body.printing-receipt-mode .print-memo-sheet,
+  body.printing-receipt-mode .print-memo-sheet * {
+    visibility: visible;
+  }
+
+  body.printing-receipt-mode .print-receipt-overlay,
+  body.printing-receipt-mode .print-memo-overlay {
+    position: static;
+    background: #ffffff;
+    padding: 0;
+  }
+
+  body.printing-receipt-mode .print-receipt-sheet,
+  body.printing-receipt-mode .print-memo-sheet {
+    border: 1px solid #cbd5e1;
+    box-shadow: none;
+    max-width: 100%;
+    width: 100%;
+  }
+
+  body.printing-receipt-mode .no-print {
+    display: none !important;
+  }
+}

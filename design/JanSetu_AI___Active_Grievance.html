@@ -1,0 +1,378 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JanSetu AI — Active Grievance</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1b29ae739639c4b5===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#1E3A8A',
+        'saffron': '#EA580C',
+        'emerald-verified': '#059669',
+        'warm-white': '#F8FAFC',
+        'tricolor-saffron': '#FF9933',
+        'tricolor-white': '#FFFFFF',
+        'tricolor-green': '#138808',
+        'light-primary': '#1E3A8A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EFF0FF',
+        'light-on-primary-container': '#00164E',
+        'light-secondary': '#A73A00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDE7',
+        'light-on-secondary-container': '#5A1C00',
+        'light-tertiary': '#005137',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BEFFDC',
+        'light-on-tertiary-container': '#002114',
+        'light-warning': '#904D00',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FFDCC3',
+        'light-on-warning-container': '#2F1500',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F8FAFC',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F9',
+        'light-surface-container': '#E2E8F0',
+        'light-surface-container-high': '#CBD5E1',
+        'light-surface-container-highest': '#94A3B8',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E1E1EF',
+        'light-on-surface-variant': '#334155',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'light-inverse-surface': '#1E293B',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#B6C4FF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Noto Sans"', 'sans-serif'],
+        'headline': ['"Noto Sans"', 'sans-serif'],
+        'title': ['"Noto Sans"', 'sans-serif'],
+        'body': ['"Noto Sans"', 'sans-serif'],
+        'label': ['"Noto Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'voice-pulse': '2000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'voice-pulse': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'voice-pulse': 'cubic-bezier(0.4, 0, 0.6, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .high-contrast-mode {
+      filter: contrast(1.18);
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div id="app-shell" class="min-h-screen flex flex-col max-w-md mx-auto bg-light-surface">
+
+    <!-- Top Gov Trust Strip & Accessibility Bar (Identical Shell) -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <!-- 2px Indian Tricolor Accent Line -->
+      <div class="grid grid-cols-3 h-0.5 w-full" aria-hidden="true">
+        <div class="bg-tricolor-saffron"></div>
+        <div class="bg-tricolor-white"></div>
+        <div class="bg-tricolor-green"></div>
+      </div>
+
+      <!-- Brand + Offline Sync Row -->
+      <div class="px-page-margin pt-gutter-sm pb-gutter-xs flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <span class="w-8 h-8 rounded-md bg-light-primary text-light-on-primary inline-flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">account_balance</span>
+          </span>
+          <div class="min-w-0">
+            <p class="font-title text-title-md text-light-primary leading-tight" data-design-text-token="title-md">JanSetu AI</p>
+            <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Digital Public Service</p>
+          </div>
+        </div>
+
+        <!-- Offline Sync Pill -->
+        <span data-component-id="badge-sync" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-sm shrink-0">
+          <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" class="w-2 h-2 rounded-full bg-emerald-verified inline-block"></span>
+          <span data-design-text-token="label-sm">Synced • Offline Ready</span>
+        </span>
+      </div>
+
+      <!-- Accessibility Controls Row -->
+      <div class="px-page-margin pb-gutter-sm pt-gutter-xs flex items-center justify-between gap-gutter-sm border-t border-light-surface-container-low">
+        <button id="lang-toggle" type="button" onclick="toggleLanguage()" class="min-h-[36px] px-3 py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-md inline-flex items-center gap-1.5 transition-colors duration-state-change ease-state-change hover:bg-light-primary-container" aria-label="Switch language between English and Hindi">
+          <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">translate</span>
+          <span id="lang-label" data-design-text-token="label-md">EN | हिंदी</span>
+        </button>
+
+        <div class="flex items-center gap-gutter-sm">
+          <div class="inline-flex items-center rounded-full bg-light-surface-container-low border border-light-outline-variant p-0.5" role="group" aria-label="Text size">
+            <button type="button" onclick="setTextScale(&#39;sm&#39;)" class="min-w-[32px] min-h-[32px] px-2 rounded-full font-label text-label-sm text-light-on-surface-variant hover:bg-light-surface-container-lowest" aria-label="Decrease text size">A-</button>
+            <button type="button" onclick="setTextScale(&#39;md&#39;)" class="min-w-[32px] min-h-[32px] px-2 rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-md" aria-label="Default text size">A</button>
+            <button type="button" onclick="setTextScale(&#39;lg&#39;)" class="min-w-[32px] min-h-[32px] px-2 rounded-full font-label text-label-md text-light-on-surface-variant hover:bg-light-surface-container-lowest" aria-label="Increase text size">A+</button>
+          </div>
+
+          <button id="contrast-toggle" type="button" onclick="toggleContrast()" class="min-w-[36px] min-h-[36px] px-2.5 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-sm inline-flex items-center gap-1 hover:bg-light-primary-container" aria-label="Toggle high contrast mode" aria-pressed="false">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">contrast</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-section">
+
+      <!-- Active Grievance Summary Card -->
+      <section aria-labelledby="grievance-heading">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">Ticket #JS-2026-4918</span>
+                <span data-component-id="badge-in-progress" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+                  <span data-design-text-token="label-sm">In Progress</span>
+                </span>
+              </div>
+              <h1 id="grievance-heading" class="font-headline text-headline-md text-light-on-surface text-balance" data-design-text-token="headline-md">
+                Broken water pipe in Ward 12
+              </h1>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Filed by Voice • Today, 09:42 AM • Jal Board
+              </p>
+            </div>
+
+            <!-- Audio Read-Aloud Speaker Button -->
+            <button type="button" onclick="toggleAudioReadout(this)" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Read aloud grievance status in Hindi or English" class="w-12 h-12 rounded-full bg-light-primary-container text-light-primary inline-flex items-center justify-center shrink-0 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">volume_up</span>
+            </button>
+          </header>
+
+          <!-- Live Resolution Timeline -->
+          <div class="pt-gutter-sm border-t border-light-surface-container-low flex flex-col gap-gutter-md">
+            <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Resolution Progress</h2>
+
+            <ol class="flex flex-col gap-gutter-md">
+              <li class="flex items-start gap-gutter-md">
+                <span class="w-7 h-7 rounded-full bg-light-tertiary-container text-light-on-tertiary-container inline-flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">check</span>
+                </span>
+                <div class="flex flex-col">
+                  <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Voice Filed &amp; Transcribed</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">09:42 AM • Verified with SHA-256 #JS-84F2A</span>
+                </div>
+              </li>
+
+              <li class="flex items-start gap-gutter-md">
+                <span class="w-7 h-7 rounded-full bg-light-tertiary-container text-light-on-tertiary-container inline-flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">check</span>
+                </span>
+                <div class="flex flex-col">
+                  <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Routed to Ward 12 Jal Board</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">09:44 AM • Assigned to Junior Engineer R. Verma</span>
+                </div>
+              </li>
+
+              <li class="flex items-start gap-gutter-md">
+                <span class="w-7 h-7 rounded-full bg-light-primary text-light-on-primary inline-flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">engineering</span>
+                </span>
+                <div class="flex flex-col">
+                  <span class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Field Inspection Scheduled</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Expected repair window: Within 24 hours</span>
+                </div>
+              </li>
+
+              <li class="flex items-start gap-gutter-md">
+                <span class="w-7 h-7 rounded-full bg-light-surface-container text-light-outline inline-flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">task_alt</span>
+                </span>
+                <div class="flex flex-col">
+                  <span class="font-title text-title-md text-light-on-surface-variant" data-design-text-token="title-md">Citizen Confirmation &amp; Closure</span>
+                  <span class="font-body text-body-md text-light-outline" data-design-text-token="body-md">You will receive a voice call to confirm repair</span>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </article>
+      </section>
+
+      <!-- XAI Decision Receipt Breakdown -->
+      <section aria-labelledby="xai-receipt-heading" class="flex flex-col gap-gutter-md">
+        <div class="flex items-baseline justify-between gap-gutter-sm">
+          <h2 id="xai-receipt-heading" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+            XAI Decision Receipt
+          </h2>
+          <span class="font-mono text-mono-sm text-light-tertiary tabular-nums" data-design-text-token="mono-sm">SHA-256 • #JS-84F2A</span>
+        </div>
+
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <!-- Eligible Scheme Explanation -->
+          <div class="flex flex-col gap-gutter-sm pb-gutter-md border-b border-light-surface-container-low">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-md">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="label-md">PM-SVANidhi — Eligible</span>
+              </span>
+              <span class="font-label text-label-sm text-light-tertiary" data-design-text-token="label-sm">₹10,000 Loan</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Why: Your street vendor certificate and Aadhaar e-KYC matched automatically. Ready for instant disbursal.
+            </p>
+          </div>
+
+          <!-- Missing 1 Doc Scheme Explanation -->
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-warning-container text-light-on-warning-container font-label text-label-md">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">info</span>
+                <span data-design-text-token="label-md">Ladli Behna — Missing 1 Doc</span>
+              </span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Why: Income and residency verified, but your bank passbook Aadhaar-seeding page is needed to finish.
+            </p>
+          </div>
+
+          <!-- Actions -->
+          <footer class="flex flex-col gap-gutter-sm pt-gutter-xs">
+            <button type="button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full min-h-[48px] px-5 py-3 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg inline-flex items-center justify-center gap-2 transition-colors duration-state-change ease-state-change hover:bg-light-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">upload_file</span>
+              <span data-design-text-token="label-lg">Upload 1 Missing Doc</span>
+            </button>
+
+            <button type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full min-h-[48px] px-5 py-3 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-primary font-label text-label-lg inline-flex items-center justify-center gap-2 transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">support_agent</span>
+              <span data-design-text-token="label-lg">Speak to Local Sahayak</span>
+            </button>
+          </footer>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation Bar (Identical Shell) -->
+    <nav aria-label="Primary navigation" class="mt-auto bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-sm py-gutter-xs">
+      <div class="grid grid-cols-4 gap-gutter-xs">
+        <a href="../home/JanSetuHome.html" class="min-h-[52px] rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low flex flex-col items-center justify-center gap-1 px-1 py-1.5">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+          <span class="font-label text-label-sm text-center" data-design-text-token="label-sm">Home</span>
+        </a>
+        <a href="ActiveGrievance.html" class="min-h-[52px] rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low flex flex-col items-center justify-center gap-1 px-1 py-1.5">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">assignment_turned_in</span>
+          <span class="font-label text-label-sm text-center" data-design-text-token="label-sm">My Schemes</span>
+        </a>
+        <a href="ActiveGrievance.html" aria-current="page" class="min-h-[52px] rounded-md bg-light-primary-container text-light-primary flex flex-col items-center justify-center gap-1 px-1 py-1.5">
+          <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">track_changes</span>
+          <span class="font-label text-label-sm text-center" data-design-text-token="label-sm">Track Ticket</span>
+        </a>
+        <a href="ActiveGrievance.html" class="min-h-[52px] rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low flex flex-col items-center justify-center gap-1 px-1 py-1.5">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">verified_user</span>
+          <span class="font-label text-label-sm text-center" data-design-text-token="label-sm">Receipts</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script>
+    let isHindi = false;
+    function toggleLanguage() {
+      isHindi = !isHindi;
+      const label = document.getElementById('lang-label');
+      const heading = document.getElementById('grievance-heading');
+      if (isHindi) {
+        label.textContent = 'हिंदी | EN';
+        heading.textContent = 'वार्ड 12 में पानी का पाइप टूटा है';
+      } else {
+        label.textContent = 'EN | हिंदी';
+        heading.textContent = 'Broken water pipe in Ward 12';
+      }
+    }
+
+    function setTextScale(scale) {
+      const shell = document.getElementById('app-shell');
+      shell.style.fontSize = scale === 'lg' ? '112%' : scale === 'sm' ? '94%' : '100%';
+    }
+
+    function toggleContrast() {
+      const shell = document.getElementById('app-shell');
+      const btn = document.getElementById('contrast-toggle');
+      const active = shell.classList.toggle('high-contrast-mode');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    }
+
+    function toggleAudioReadout(btn) {
+      const active = btn.classList.toggle('bg-light-primary');
+      btn.classList.toggle('text-light-on-primary', active);
+      btn.classList.toggle('bg-light-primary-container', !active);
+      btn.classList.toggle('text-light-primary', !active);
+    }
+  </script>
+
+
+</body></html>

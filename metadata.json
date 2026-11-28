@@ -1,0 +1,6 @@
+{
+  "name": "JanSetu AI",
+  "description": "Voice-first digital public service platform for scheme eligibility receipts, grievance tracking, substantive resolution auditing, and open ward transparency.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
